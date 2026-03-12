@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sudoku</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <h1>🔢 Sudoku</h1>
+    <div id="top-bar">
+      <div id="diff-btns">
+        <button class="diff-btn active" data-diff="easy">🟢 Easy</button>
+        <button class="diff-btn" data-diff="medium">🟡 Medium</button>
+        <button class="diff-btn" data-diff="hard">🔴 Hard</button>
+      </div>
+      <div id="stats">
+        <span>⏱ <span id="timer">0:00</span></span>
+        <span>💡 <span id="hints-left">3</span></span>
+      </div>
+    </div>
+    <div id="board"></div>
+    <div id="numpad"></div>
+    <div id="actions">
+      <button id="hint-btn">💡 Hint</button>
+      <button id="erase-btn">← Erase</button>
+      <button id="notes-btn">📝 Notes</button>
+      <button id="new-btn">🔄 New Game</button>
+    </div>
+    <div id="win-msg" class="hidden">🎉 Solved! Time: <span id="win-time"></span></div>
+  </div>
+  <script src="src/generator.js"></script>
+  <script src="src/solver.js"></script>
+  <script src="src/game.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
